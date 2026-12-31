@@ -1,2 +1,4 @@
 ragappenv
 .env
+
+data/faiss_index
