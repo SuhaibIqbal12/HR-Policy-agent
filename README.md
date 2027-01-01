@@ -1,6 +1,13 @@
 
 # HR Policy Assistant | Agentic RAG
 
+## 🚀 Live Demo
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://hr-policy-agent-idkgtqvxxlbm9h7prfwcuf.streamlit.app/)
+
+[Try the HR Policy Assistant](https://hr-policy-agent-idkgtqvxxlbm9h7prfwcuf.streamlit.app/)
+
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
@@ -261,3 +268,4 @@ AI Engineering | Generative AI | Agentic AI | Python
 
 - GitHub: [SuhaibIqbal12](https://github.com/SuhaibIqbal12)
 - Portfolio: [Suhaib Iqbal](https://suhaib-proof-lab.vercel.app/)
+- 
